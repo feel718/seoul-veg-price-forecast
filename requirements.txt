@@ -1,0 +1,12 @@
+pandas>=2.2
+pyarrow
+numpy
+lightgbm
+shap
+statsmodels
+scikit-learn
+matplotlib
+requests
+nbformat
+nbconvert
+ipykernel
